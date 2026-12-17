@@ -1,0 +1,36 @@
+.experience {
+  padding-top: var(--space);
+  background: var(--slate);
+  color: var(--white);
+
+  ol {
+    margin-top: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) minmax(0, 6fr);
+    gap: 0.5rem 2rem;
+    align-items: baseline;
+  }
+
+  li + li {
+    margin-top: 2.75rem;
+  }
+}
+
+.experience-period {
+  color: var(--lime);
+  font: 700 1.5rem/1.2 var(--display);
+}
+
+.experience-place {
+  margin-top: 0.2rem;
+  color: var(--soft-on-slate);
+}
+
+@media (max-width: 800px) {
+  .experience li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

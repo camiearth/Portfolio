@@ -1,0 +1,163 @@
+/* Graphite palette: greys from a misty morning, with one lime accent. */
+:root {
+  --ink: #1b1d1f;
+  --slate: #3c4145;
+  --lime: #d9e86a;
+  --sky: #dfe3e5;
+  --sky-low: #f3f5f6;
+  --soft: #c5cacd; /* quiet text on ink */
+  --soft-on-slate: #dadee0;
+  --link: #3f5a12;
+  --white: #ffffff;
+  --display: 'National Park Variable', 'Trebuchet MS', sans-serif;
+  --text: 'Literata Variable', Georgia, serif;
+  --header: 4rem;
+  --space: clamp(4.5rem, 10vw, 8rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--text);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+/* Justified running text. Hyphenation keeps the gaps between words small. */
+.about-text p,
+.project-featured p:not(.project-summary, .project-links),
+.project-grid p:not(.project-links),
+.experience li > p:last-child,
+.expertise-grid p {
+  text-align: justify;
+  hyphens: auto;
+  hyphenate-limit-chars: 6 2 3;
+  text-wrap: wrap;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.22em;
+
+  &:hover {
+    text-decoration-thickness: 0.16em;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.wrap {
+  width: min(100% - 2.5rem, 72rem);
+  margin-inline: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7em 1.3em;
+  border: 2px solid var(--ink);
+  border-radius: 2em;
+  background: var(--ink);
+  color: var(--white);
+  font: 600 1.0625rem/1.3 var(--display);
+  text-decoration: none;
+
+  &:hover {
+    background: var(--slate);
+    border-color: var(--slate);
+  }
+}
+
+.button-quiet {
+  background: rgb(243 245 246 / 0.8);
+  color: var(--ink);
+
+  &:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--white);
+  }
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.6rem 1rem;
+  background: var(--white);
+  opacity: 0;
+  pointer-events: none;
+
+  &:focus {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

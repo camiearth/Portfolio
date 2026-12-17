@@ -1,0 +1,12 @@
+{
+  "short_name": "Camilla Lo Conte",
+  "name": "Camilla Lo Conte, AI scientist for computational science",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": ".",
+  "display": "browser",
+  "theme_color": "#dfe3e5",
+  "background_color": "#dfe3e5"
+}

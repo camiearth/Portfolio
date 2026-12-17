@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "./static/css/main.51375c44.css",
+    "main.js": "./static/js/main.b71d4d56.js",
+    "static/media/forest.mp4": "./static/media/forest.7f76115c919778ae5840.mp4",
+    "static/media/forest-small.mp4": "./static/media/forest-small.220f9cd814b96c83dc13.mp4",
+    "static/media/forest-poster.jpg": "./static/media/forest-poster.f43a7eb795a7a1bb3893.jpg",
+    "static/media/airaware.jpg": "./static/media/airaware.66fc4401fc92e938eef3.jpg",
+    "static/media/drug-screening.jpg": "./static/media/drug-screening.bd78cac42abc9c955ce1.jpg",
+    "static/media/knowledge-graph.jpg": "./static/media/knowledge-graph.876d587234562a1c5954.jpg",
+    "static/media/camilla.jpeg": "./static/media/camilla.475bb3d86eae9f79ca36.jpeg",
+    "static/media/vibraclip.png": "./static/media/vibraclip.efb63333959bad616777.png",
+    "static/media/literata-latin-wght-normal.woff2": "./static/media/literata-latin-wght-normal.3bc8a4591b427fc98595.woff2",
+    "static/media/literata-latin-ext-wght-normal.woff2": "./static/media/literata-latin-ext-wght-normal.518942c883b8f10c1f3d.woff2",
+    "static/media/national-park-latin-wght-normal.woff2": "./static/media/national-park-latin-wght-normal.550ece3edd1ba5549bdd.woff2",
+    "static/media/national-park-latin-ext-wght-normal.woff2": "./static/media/national-park-latin-ext-wght-normal.171efebfd7cb65ec45be.woff2",
+    "static/media/literata-cyrillic-wght-normal.woff2": "./static/media/literata-cyrillic-wght-normal.c1ad307687aea7c751e1.woff2",
+    "static/media/literata-greek-wght-normal.woff2": "./static/media/literata-greek-wght-normal.a31844a45f44ef3bd89e.woff2",
+    "static/media/literata-greek-ext-wght-normal.woff2": "./static/media/literata-greek-ext-wght-normal.163113b325e1a40690db.woff2",
+    "static/media/literata-vietnamese-wght-normal.woff2": "./static/media/literata-vietnamese-wght-normal.775e14a8b5f9de3c8801.woff2",
+    "static/media/national-park-vietnamese-wght-normal.woff2": "./static/media/national-park-vietnamese-wght-normal.5ed4d979adbef0df8193.woff2",
+    "static/media/literata-cyrillic-ext-wght-normal.woff2": "./static/media/literata-cyrillic-ext-wght-normal.4d8536690db9c4446935.woff2",
+    "index.html": "./index.html"
+  },
+  "entrypoints": [
+    "static/css/main.51375c44.css",
+    "static/js/main.b71d4d56.js"
+  ]
+}

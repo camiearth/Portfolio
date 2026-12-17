@@ -1,0 +1,28 @@
+.expertise {
+  padding-block: var(--space);
+  background: var(--slate);
+  color: var(--white);
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3rem 2rem;
+  margin-top: clamp(2rem, 5vw, 3rem);
+
+  p {
+    margin-top: 0.6rem;
+    color: var(--soft-on-slate);
+  }
+
+  ul {
+    margin-top: 1.25rem;
+    font: 600 1.125rem/1.65 var(--display);
+  }
+}
+
+@media (max-width: 800px) {
+  .expertise-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

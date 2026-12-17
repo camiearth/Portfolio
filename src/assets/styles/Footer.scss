@@ -1,0 +1,13 @@
+.site-footer {
+  padding-block: 2rem;
+  background: var(--ink);
+  color: var(--soft);
+  font: 500 0.9375rem/1.5 var(--display);
+
+  .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+  }
+}

@@ -1,0 +1,124 @@
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: max(38rem, calc(100vh - var(--header)));
+  min-height: max(38rem, calc(100svh - var(--header)));
+  overflow: hidden;
+  background: linear-gradient(var(--sky), var(--sky-low) 42%);
+}
+
+/* The video fills the lower part and its clouds melt into the sky above. */
+.hero-video {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 66%;
+  object-fit: cover;
+  object-position: 50% 0;
+  -webkit-mask-image: linear-gradient(transparent, #000 22%);
+  mask-image: linear-gradient(transparent, #000 22%);
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(1.5rem, 5vh, 4rem);
+
+  h1 {
+    margin-left: -0.04em;
+    font-size: clamp(3.5rem, 11.5vw, 9rem);
+    font-weight: 800;
+    line-height: 0.92;
+    letter-spacing: -0.035em;
+  }
+}
+
+.hero-role {
+  margin-top: 1.25rem;
+  font: 600 clamp(1.375rem, 2.6vw, 2rem)/1.25 var(--display);
+}
+
+.hero-intro {
+  max-width: 44ch;
+  margin-top: 0.5rem;
+  font-size: 1.1875rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.treeline {
+  position: absolute;
+  inset: auto 0 -1px;
+  height: clamp(7rem, 24vh, 15rem);
+
+  /* Low mist, so the dark peaks stand out from the trees behind them. */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -45% 0 0;
+    background: linear-gradient(rgb(236 239 241 / 0), rgb(236 239 241 / 0.72) 85%);
+    pointer-events: none;
+  }
+}
+
+.treeline-plot {
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: max(100%, 56rem);
+  transform: translateX(-50%);
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-origin: bottom;
+    animation: grow 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  path {
+    fill: var(--ink);
+  }
+}
+
+.treeline-peak {
+  position: absolute;
+  padding: 0.15rem 0.6rem;
+  border-radius: 1em;
+  background: var(--lime);
+  font: 700 0.9375rem/1.4 var(--display);
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate(-50%, -0.4rem);
+}
+
+/* Small phones: keep the text and both buttons on the sky. */
+@media (max-width: 440px) {
+  .hero {
+    min-height: max(43rem, calc(100vh - var(--header)));
+    min-height: max(43rem, calc(100svh - var(--header)));
+  }
+
+  .hero-video {
+    height: 58%;
+  }
+
+  .hero-actions {
+    gap: 0.6rem;
+
+    .button {
+      padding-inline: 1.05em;
+    }
+  }
+}
+
+@keyframes grow {
+  from {
+    transform: scaleY(0.05);
+  }
+}
