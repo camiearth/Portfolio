@@ -6,6 +6,9 @@
 <meta name="theme-color" content="#dfe3e5"><link rel="canonical" href="https://camiearth.github.io/Portfolio/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png">
 <meta property="og:type" content="website"><meta property="og:url" content="https://camiearth.github.io/Portfolio/"><meta property="og:title" content="Camilla Lo Conte, AI scientist for computational science"><meta property="og:description" content="I build machine learning models for chemistry, with expertise in graph neural networks"><meta property="og:image" content="https://camiearth.github.io/Portfolio/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.className='wait'</script>
+<link rel="preload" href="national-park.woff2" as="font" type="font/woff2" crossorigin><link rel="modulepreload" href="main.js"><link rel="modulepreload" href="three.module.min.js"><link rel="modulepreload" href="data.js">
+<link rel="preload" href="mid.webp" as="image" crossorigin><link rel="preload" href="far.jpg" as="image" crossorigin><link rel="preload" href="near.webp" as="image" crossorigin><link rel="preload" href="depth.png" as="image" crossorigin>
 <style>
 @font-face{font-family:"National Park";src:url(national-park.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Literata;src:url(literata.woff2) format("woff2");font-weight:200 900;font-display:swap}
@@ -26,8 +29,8 @@ a{color:inherit;text-decoration-thickness:.08em;text-underline-offset:.22em}a:ho
 <style>
 #view{position:fixed;inset:0;width:100%;height:100vh;height:100lvh;z-index:-1;opacity:0;transition:opacity .9s}
 .on #view{opacity:1}
-.back{position:fixed;inset:0;z-index:-2;background:linear-gradient(#dfe3e5,#eceff1 34%,#0000 62%),url(far.jpg) 50% 100%/cover}
-header{position:sticky;z-index:10;top:0;height:var(--head);background:var(--sky);font:600 17px/1.4 var(--display)}
+.back{position:fixed;inset:0;z-index:-2;background:linear-gradient(#dfe3e5,#eceff1 34%,#0000 62%),url(forest.jpg) 50% 100%/cover}
+body{padding-top:var(--head)}header{position:fixed;z-index:10;top:0;left:0;right:0;height:var(--head);background:#dfe3e5fa;font:600 17px/1.4 var(--display)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:100%}
 header a{text-decoration:none}#name{font-weight:700;font-size:18px;transition:opacity .2s}#name.off{opacity:0;visibility:hidden}
 nav{display:flex;gap:4px;margin-right:-12px}nav a{padding:10px 12px}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:.16em;text-underline-offset:.35em}
@@ -41,7 +44,9 @@ nav{display:flex;gap:4px;margin-right:-12px}nav a{padding:10px 12px}nav a:hover,
 .hero{position:relative;min-height:max(640px,calc(100vh - var(--head)));min-height:max(640px,calc(100svh - var(--head)));overflow:hidden}
 .hero .wrap{padding-top:clamp(24px,5vh,64px)}
 h1{margin-left:-.04em;font-size:clamp(56px,9vw,112px);font-weight:800;line-height:.92;letter-spacing:-.035em;white-space:nowrap}
-.on h1{opacity:0}@media(max-width:700px){h1{font-size:min(15.5vw,84px)}}
+/* while the 3D loads: sky, and the name with a drawn lime edge. The flat forest is only for browsers without 3D */
+.wait .back{background:linear-gradient(#dfe3e5,#eceff1 45%,#d3d9da)}.wait #ridge svg{opacity:0}
+h1{transition:opacity .5s .25s}.wait h1{text-shadow:.01em .01em #c9d85f,.02em .02em #c0cf5a,.03em .03em #b7c655,.04em .04em #aebd50,.05em .05em #a5b44b,.06em .06em #9cab46}.on h1{opacity:0}@media(max-width:700px){h1{font-size:min(15.5vw,84px)}}
 .role{margin-top:22px;font:600 clamp(22px,2.6vw,32px)/1.25 var(--display)}.intro{max-width:44ch;margin-top:8px;font-size:19px}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 #ridge{position:absolute;bottom:0;left:50%;width:max(100%,896px);transform:translateX(-50%);height:clamp(112px,24vh,240px)}
@@ -72,7 +77,7 @@ h1{margin-left:-.04em;font-size:clamp(56px,9vw,112px);font-weight:800;line-heigh
 .gap{position:relative;height:max(540px,92vh);display:flex;align-items:end}
 .gap p{margin-bottom:clamp(24px,5vh,56px);max-width:34ch;padding:12px 18px;border-radius:4px;background:#fffffff0;font:600 18px/1.35 var(--display)}
 @media(max-width:700px){.gap p{margin-bottom:84px}}
-html:not(.on) .gap{display:none}
+html:not(.on):not(.wait) .gap{display:none}
 </style>
 <section id="about"><div class="wrap ab"><div class="pane sq"><img src="camilla.jpg" alt="Camilla Lo Conte"></div>
 <div><h2>Hola, I'm Cami</h2><p>I'm a computational scientist working on AI-driven materials discovery, with a background in chemistry and computational bio­engineering.</p><p>In my PhD at ICIQ, I develop machine learning models for sustainable energy materials, where artificial intelligence, chemistry and physics meet.</p><p>When I'm not coding, you'll find me outdoors: doing calisthenics, walking or meditating in nature, or surfing. These are my go-to ways to recharge and find inspiration.</p></div><div class="edu"><h3>Education</h3><ul><li><strong>PhD, AI for materials science</strong><span>ICIQ, in progress</span></li><li><strong>MSc Computational Bioengineering</strong><span>Universitat Pompeu Fabra</span></li><li><strong>MSc Chemistry</strong><span>University of Turin</span></li><li><strong>BSc Chemistry</strong><span>University of Turin</span></li></ul></div></div></section>

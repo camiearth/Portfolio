@@ -141,7 +141,7 @@ async function start(){
     if(Math.abs(eye.x-px)+Math.abs(eye.y-py)>.004){px=eye.x;py=eye.y;root.style.setProperty('--ex',px.toFixed(3));root.style.setProperty('--ey',py.toFixed(3))}
     frame()}
   window.__cami={frame,eye,time};
-  frame();root.classList.add('on');if(!window.__still)requestAnimationFrame(loop)}
+  frame();root.className='wait on';if(!window.__still)requestAnimationFrame(loop)}
 
 /* ---------- follow the viewer's head ---------- */
 const say=t=>$('msg').textContent=t,camBtn=$('cam');let stream=null,hush;
@@ -178,4 +178,4 @@ if(phone&&'DeviceOrientationEvent'in window)(async()=>{let p=null,s='';try{p=awa
 const open3d=new Set();new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?open3d.add(e.target):open3d.delete(e.target));$('look').classList.toggle('away',!open3d.size&&!stream)},{rootMargin:'-30% 0px -35% 0px'}).observe($('home'));
 for(const g of['gapA','gapB'])new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?open3d.add(e.target):open3d.delete(e.target));$('look').classList.toggle('away',!open3d.size&&!stream)},{rootMargin:'-30% 0px -35% 0px'}).observe($(g));
 
-start().catch(e=>console.error('3D is off, showing the flat page:',e));   // the page reads fully without it
+start().catch(e=>{root.className='';console.error('3D is off, showing the flat page:',e)});   // the page reads fully without it
